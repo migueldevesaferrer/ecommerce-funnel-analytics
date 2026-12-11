@@ -104,18 +104,15 @@ Esto levanta:
 
 ---
 
-### 3.3 Crear la base de datos
+### 3.3 Comprobar la base de datos
 
-Entrar al contenedor:
+`docker-compose.yml` ya crea la base de datos `ecommerce_db` y el usuario `admin`, por lo que no hay que crearla manualmente. Para comprobar la conexión:
 
-```docker exec -it postgres_db psql -U postgres```
+```bash
+docker exec -it postgres_db psql -U admin -d ecommerce_db
+```
 
-
-Crear la base de datos:
-
-```CREATE DATABASE ecommerce_db;```
-
-Salir con \q.
+Salir con `\q`.
 
 ---
 
